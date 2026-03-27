@@ -1,14 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+    }
+
+    .video-container {
+      width: 100%;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px; /* optional schön fürs UI */
+    }
+  </style>
 </head>
 <body>
-  <video autoplay muted loop playsinline width="600">
-  <source src="noah.MP4" type="video/mp4">
-  Dein Browser unterstützt das Video-Tag nicht.
-</video>
+
+<div class="video-container">
+  <video controls playsinline poster="thumbnail.jpg">
+    <source src="noah.MP4" type="video/mp4">
+    Dein Browser unterstützt das Video-Tag nicht.
+  </video>
+</div>
+
 </body>
 </html>
